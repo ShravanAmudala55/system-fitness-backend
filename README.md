@@ -1,6 +1,6 @@
 # System: Level Up — Backend API
 
-A Go/PostgreSQL REST API powering **The System: Level Up**, an AI-driven fitness platform that gamifies real-world exercise through XP, levelling, quests, and social features. This repo contains an extracted portion of the backend source from a larger production system, shared here to showcase backend architecture and implementation.
+A Go/PostgreSQL REST API powering **The System: Level Up**, an a computer vision-based fitness platform that gamifies real-world exercise through XP, levelling, quests, and social features. This repo contains an extracted portion of the backend source from a larger production system, shared here to showcase backend architecture and implementation.
 
 > Full platform includes an iOS client and custom embedded hardware (ESP32-CAM + Raspberry Pi Zero 2W) for automated workout tracking — this repo covers the backend API layer.
 
